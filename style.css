@@ -1,0 +1,79 @@
+:root {
+    --primary: #5f27cd;
+    --physics: #341f97;
+    --chemistry: #ee5253;
+    --biology: #10ac84;
+    --ecology: #ff9f43;
+    --pw-yellow: #feca57;
+}
+
+body { font-family: 'Poppins', sans-serif; background-color: #f8f9fa; margin: 0; }
+
+.navbar {
+    background: #222f3e;
+    color: white;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.powered { font-size: 0.7rem; color: var(--pw-yellow); display: block; }
+
+#searchInput {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    width: 300px;
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1000&q=80');
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.container { padding: 40px 5%; }
+.chapter-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover { transform: translateY(-5px); }
+
+.badge {
+    padding: 4px 12px;
+    border-radius: 10px;
+    font-size: 0.75rem;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.physics { background: var(--physics); }
+.chemistry { background: var(--chemistry); }
+.biology { background: var(--biology); }
+.ecology { background: var(--ecology); }
+
+.links { display: flex; gap: 10px; margin-top: 15px; }
+.btn {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.note-btn { background: #eee; color: #333; }
+.video-btn { background: #ff4757; color: white; }
